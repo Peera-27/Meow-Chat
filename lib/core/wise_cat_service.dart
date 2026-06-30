@@ -2,7 +2,7 @@ import 'package:google_generative_ai/google_generative_ai.dart';
 
 class WiseCatService {
   // ⚠️ API Key ของคุณ
-  static const String _apiKey = 'AIzaSyB8seNlp-oVpGvZksUazw-6ynW9XhmcYFc';
+  static const String _apiKey = 'Api-key';
 
   static Future<String> chatWithCat(String userMessage) async {
     try {
